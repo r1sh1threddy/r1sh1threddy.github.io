@@ -222,6 +222,7 @@ p { margin: 0 0 14px; }
 .clist li { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; padding: 14px 0; border-bottom: 1px solid var(--line); }
 .clist li:first-child { border-top: 1px solid var(--line); }
 .clist .r { font-family: var(--font-mono); font-size: 12.5px; color: var(--muted); }
+.clist li > span:first-child { flex: 1 1 0; min-width: 0; }
 .soon { font-family: var(--font-mono); font-size: 11.5px; color: var(--accent); border: 1px solid currentColor; border-radius: 7px; padding: 1px 10px; }
 
 /* Contact */
@@ -406,11 +407,8 @@ footer .wrap { display: flex; justify-content: space-between; gap: 12px; flex-wr
           <li><span><b>B.Tech Computer Science</b><br><span class="muted">Gandhi Institute of Technology and Management</span></span><span class="r">May 2023</span></li>
         </ul>
         <ul class="clist">
-          <li><span>CompTIA Security+ (SY0-801)</span><span class="r">Dec 2026</span></li>
-          <li><span>Microsoft Cloud and AI Security Engineer Associate (SC-500)</span></li>
-          <li><span>Okta Certified Professional</span></li>
-          <li><span>Cisco Cybersecurity Essentials &amp; Networking Essentials</span></li>
-          <li><span>TryHackMe Junior Penetration Tester (PT1)</span><span class="soon">In progress</span></li>
+          <li><span>CompTIA Security+ <span style="white-space:nowrap">(SY0-801)</span></span><span class="r">Dec 2026</span></li>
+          <li><span>Microsoft Cloud &amp; AI Security Engineer <span style="white-space:nowrap">(SC-500)</span></span><span class="r">Oct 2026</span></li>
         </ul>
       </div>
     </div></div>
@@ -469,7 +467,7 @@ footer .wrap { display: flex; justify-content: space-between; gap: 12px; flex-wr
       'nmap skills': 'PORT       STATE  SERVICE\ncan0       open   CAN bus, UDS, ECU communication, SavvyCAN, candump\n443/tcp    open   OSI L3-7, web app security, F5 ASM, Advanced WAF\n514/udp    open   Splunk, Microsoft Sentinel, Defender XDR\n389/tcp    open   Azure, AWS, Entra ID, Active Directory, IAM, MFA\n8080/tcp   open   Burp Suite, Metasploit, Nmap, Ghidra\n22/tcp     open   Python, C/C++, Bash, PowerShell, Linux, Docker',
       'cat experience': 'Jun 2025  CyberTruck Challenge, participant\n          Replayed 60% of captured service commands on an unreleased Mack truck without authentication.\nJun 2022  VIEH Group, Security Engineer\n          Built a tool to recover deleted files during an internship.',
       'cat projects': '- Automated access provisioning (AD, LDAP, PowerShell)\n- Custom Bad-USB payloads (Flipper Zero, USB HID)\n- AR indoor navigation (Unity 3D, sensor data)',
-      'cat certs': '- CompTIA Security+ (SY0-801), Dec 2026\n- Microsoft Cloud and AI Security Engineer Associate (SC-500)\n- Okta Certified Professional\n- Cisco Cybersecurity Essentials, Networking Essentials\n- TryHackMe Junior Penetration Tester (PT1), in progress',
+      'cat certs': '- CompTIA Security+ (SY0-801), Dec 2026\n- Microsoft Cloud and AI Security Engineer Associate (SC-500), Oct 2026',
       'cat contact': 'Email: rishith04nov@gmail.com\nLinkedIn: linkedin.com/in/rishith-reddy-o',
       // hidden files: only visible with ls -a
       'cat .bash_history': '-- cd CTF\n-- echo "UlJPe3JlcGxheV8=" | base64 -d\n-- candump can0 | grep 7E8\n-- echo "<the 7E8 data bytes>" | xxd -r -p\n-- cat .notes\n-- submit RRO{...}\n-- cd ..',
